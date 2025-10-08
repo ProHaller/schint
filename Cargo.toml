@@ -2,6 +2,7 @@
 name = "schint"
 version = "0.0.1"
 edition = "2024"
+repository = "https://github.com/ProHaller/schint"
 
 [dependencies]
 serde = { version = "1.0.228", features = ["derive"] }
@@ -12,3 +13,8 @@ ron = "0.11.0"
 mlua = { version = "0.11.4", features = ["lua54", "serialize"] }
 indexmap = "2.11.4"
 heck = "0.5"
+
+# The profile that 'dist' will build with
+[profile.dist]
+inherits = "release"
+lto = "thin"
