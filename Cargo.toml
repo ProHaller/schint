@@ -10,7 +10,7 @@ serde_json = "1.0.145"
 serde_yaml = "0.9.34"
 toml = "0.9.7"
 ron = "0.11.0"
-mlua = { version = "0.11.4", features = ["lua54", "serialize"] }
+mlua = { version = "0.11.4", features = ["lua54", "serialize", "vendored"] }
 indexmap = "2.11.4"
 heck = "0.5"
 
